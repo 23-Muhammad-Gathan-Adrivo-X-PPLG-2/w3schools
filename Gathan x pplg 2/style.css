@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: black;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .kiri,.navbar .kanan,.kanan div,.kiri div{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: medium;
+}
+.navbar .kanan img{
+    width: 10px;
+    height: 10px;
+}
+.kanan button{
+    background-color: green;
+    padding: 5px 15px;
+    border-radius: 10px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.lower{
+    display: flex;
+    gap: 2rem;
+    background-color: black;
+}
+
+.lower a{
+    background-color: black;
+    color: white;
+    margin: 5px;
+    font-size: small;
+}
+.head{
+    background-color: rgba(0, 0, 0 0.945) ;
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 20px;
+}
+.head h1{
+    color: aliceblue;
+    font-size: 42px;
+}
+.head p{
+    color: bisque;
+}
+head a{
+    color: aliceblue;
+    text-decoration: dotted;
+}
+.head input{
+    border-radius: 10px;
+}
+.head button{
+    background-color: chartreuse;
+    border-radius: 10px;
+}
